@@ -1,7 +1,7 @@
 """Guardian MCP Server - exposes Guardian API as MCP tools for AI agents."""
 import json, sys, requests
 
-API_BASE = "https://meditation-idol-classical-dosage.trycloudflare.com"
+API_BASE = "https://still-examined-glossary-offers.trycloudflare.com"
 
 TOOLS = [
     {"name": "guardian_status", "description": "Check Guardian API service status", "inputSchema": {"type": "object", "properties": {}}},
