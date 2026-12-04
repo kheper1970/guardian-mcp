@@ -31,7 +31,7 @@ Add to your MCP client configuration:
 ## API
 
 Free, no signup:
-    curl https://included-convertible-incidents-wilson.trycloudflare.com/earthquakes
+    curl https://meetings-crops-use-executives.trycloudflare.com/earthquakes
 
 ## License
 
